@@ -5,8 +5,8 @@
 
 **Laravel | Vue.js**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-USERNAME)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-herzallah)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedyousefhr@example.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mohamedherzallah&label=Profile%20Views&color=0e75b6&style=flat)
 
@@ -21,7 +21,7 @@
 - 🔭 Currently working on: **[your current project]**
 - 🌱 Currently learning: **[something you're learning]**
 - 🌍 Languages: Arabic, English
-- 📫 Reach me: [your email / LinkedIn]
+- 📫 Reach me: [https://www.linkedin.com/in/mohamed-herzallah/]
 
 ---
 
